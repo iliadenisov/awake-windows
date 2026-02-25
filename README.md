@@ -10,7 +10,7 @@ Build your own executable on Windows using Go 1.25 or later:
 go build -o awake.exe main.go
 ```
 
-Or download the artifact from the latest release, place it in a desired location (`%USERPROFILE%` is a good choice), and run it.
+Or download the [`awake.zip`](https://github.com/iliadenisov/awake-windows/releases/download/v1.0.0/awake.zip) artifact from the latest [release](https://github.com/iliadenisov/awake-windows/releases), unpack `awake.exe` file and place it in a desired location (`%USERPROFILE%` usually is a good choice), and run it.
 
 The utility runs in the background until a restart or logoff. You can force it to stop by opening Task Manager (**Ctrl** + **Shift** + **Esc**).
 
